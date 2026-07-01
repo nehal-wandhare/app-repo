@@ -89,7 +89,7 @@ jobs:
 
     # 🔹 11. StackHawk (DAST)
     - name: StackHawk DAST Scan
-      uses: stackhawk/hawkscan-action@v2
+      uses: stackhawk/hawkscan-action@v3
       with:
         apiKey: ${{ secrets.HAWK_API_KEY }}
         configurationFiles: stackhawk.yml
